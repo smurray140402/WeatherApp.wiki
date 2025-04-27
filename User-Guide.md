@@ -1,7 +1,7 @@
 # 🌦️ WeatherApp User Guide
 Welcome to the WeatherApp! This guide will help you set up, run, and understand the app.
 ## 📋 Table of Contents
-[Introduction](#Introduction)
+[Introduction](#introduction)
 
 [Installation](#installation)
 
