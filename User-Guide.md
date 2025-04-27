@@ -3,7 +3,7 @@ Welcome to the WeatherApp! This guide will help you set up, run, and understand 
 ## 📋 Table of Contents
 [Introduction](#introduction)
 
-[Installation](w#installation)
+[Installation](#installation)
 
 [Running the App](#running-the-app)
 
@@ -11,10 +11,10 @@ Welcome to the WeatherApp! This guide will help you set up, run, and understand 
 
 [Testing the PWA](#testing-the-pwa)
 
-## 🌟 Introduction
+## 🌟 Introduction {#introduction}
 WeatherApp is a cross-platform mobile and web app built with Angular and Ionic. It fetches and displays weather data, making it easy to stay updated wherever you are!
 
-## 🛠️ Installation {#introduction}
+## 🛠️ Installation {#installation}
 Make sure you have installed:
 
 Node.js, Ionic CLI and Angular CLI
